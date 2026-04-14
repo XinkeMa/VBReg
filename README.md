@@ -1,2 +1,2 @@
 # VBReg
-This repository provides the official tensorflow implementation of VBReg in the following papers.
+This repository provides the official Matlab implementation of VBReg in the following papers.
